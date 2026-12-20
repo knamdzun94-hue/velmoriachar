@@ -1,0 +1,11 @@
+{
+  "display_name": "Велмория • Сад чувств",
+  "loading_order": 95,
+  "requires": [],
+  "optional": [],
+  "dependencies": [],
+  "js": "index.js",
+  "css": "fonts.css",
+  "author": "Velmoria",
+  "version": "1.0.0"
+}

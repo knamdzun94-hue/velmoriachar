@@ -1,0 +1,6 @@
+@font-face{font-family:VelmoriaTitle;src:url(art/CormorantGaramond_700Bold.woff) format('woff');font-weight:700;font-display:swap}
+@font-face{font-family:VelmoriaText;src:url(art/Nunito_400Regular.woff) format('woff');font-weight:400;font-display:swap}
+@font-face{font-family:VelmoriaText;src:url(art/Nunito_700Bold.woff) format('woff');font-weight:700;font-display:swap}
+#velmoria-garden{width:100%;min-width:0;clear:both;display:block;margin:14px auto 4px;max-width:800px}
+#velmoria-switch{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:6px;padding:9px 4px}
+#velmoria-switch .menu_button{width:auto;margin:0;padding:6px 10px}
